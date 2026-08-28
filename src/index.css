@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Jost", "Helvetica Neue", sans-serif;
+
+  --color-cream: #f8f2e7;
+  --color-cream-dark: #efe4d1;
+  --color-beige: #e8d9bf;
+  --color-beige-dark: #cdb182;
+  --color-blush: #f1ded4;
+  --color-blush-dark: #e3bfae;
+  --color-gold: #b68a4e;
+  --color-gold-light: #d4af7a;
+  --color-gold-dark: #8f6a37;
+  --color-ink: #4a3a2a;
+  --color-ink-soft: #7a6753;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-gold-light);
+  color: var(--color-cream);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* thin gold scrollbar for a refined feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-beige-dark);
+  border-radius: 999px;
+  border: 2px solid var(--color-cream);
+}
